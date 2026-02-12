@@ -10,7 +10,7 @@
       <h1>Todo List App</h1>
       <div class="auth-status">
         <span id="authUserLabel">Not logged in</span>
-        <button id="logoutBtn" disabled>Logout</button>
+        <button id="logoutButton" disabled>Logout</button>
       </div>
     </header>
 
@@ -18,7 +18,7 @@
       <div class="tabs">
         <button id="tabLogin" class="active">Login</button>
         <button id="tabRegister">Register</button>
-        <button id="tabTodos">Todos</button>
+        <button id="tabTodos" class="disabled">Todos</button>
       </div>
 
       <div id="globalMessage" class="message hidden"></div>
@@ -35,7 +35,7 @@
             <label for="loginPassword">Password</label>
             <input type="password" id="loginPassword" required />
           </div>
-          <button type="submit">Login</button>
+          <button id="submit">Login</button>
         </form>
       </section>
 
@@ -88,6 +88,6 @@
         <ul id="todosList" class="todos-list"></ul>
       </section>
     </main>
-    <script src="script.js"></script>
+    <script src="./script.js" type="module"></script>
   </body>
 </html>

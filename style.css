@@ -60,6 +60,11 @@ main {
   border-color: #333;
 }
 
+.tabs button.disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 form {
   margin-bottom: 20px;
 }
@@ -134,7 +139,6 @@ form button {
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  align-items: flex-start;
 }
 .todo-main {
   flex: 1;
@@ -154,7 +158,8 @@ form button {
 }
 .todo-actions {
   display: flex;
-  flex-direction: column;
+  flex-direction: column-reverse;
+  align-items: flex-end;
   gap: 4px;
 }
 .todo-actions button {
